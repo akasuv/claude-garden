@@ -26,6 +26,7 @@ aliases:
 
 ### Terminal/CLI
 - [[AI Coding Tools#Claude Code|Claude Code]] - $17/mo, 80.9% accuracy - [claude.ai](https://claude.ai/claude-code)
+  - [[Claude Code 完全使用手册|完整手册]] | [[Claude Code Skills 深入探索|Skills]] | [[Claude Code Plugins 深入探索|Plugins]]
 - [[AI Coding Tools#Aider|Aider]] - FREE, open source - [aider.chat](https://aider.chat)
 - [[AI Coding Tools#Warp|Warp]] - FREE-$200/mo, AI terminal - [warp.dev](https://warp.dev)
 

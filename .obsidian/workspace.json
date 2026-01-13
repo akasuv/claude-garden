@@ -6,7 +6,6 @@
       {
         "id": "dc2ad5006ed351e3",
         "type": "tabs",
-        "dimension": 74.72178060413354,
         "children": [
           {
             "id": "72a96cf941b407a1",
@@ -14,29 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AI Coding Tools.md",
-                "mode": "source",
+                "file": "Claude Code 完全使用手册.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AI Coding Tools"
-            }
-          }
-        ]
-      },
-      {
-        "id": "ff47ae74c29f09d3",
-        "type": "tabs",
-        "dimension": 25.27821939586645,
-        "children": [
-          {
-            "id": "2472769d67987571",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "title": "Claude Code 完全使用手册"
             }
           }
         ]
@@ -96,8 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300.5,
-    "collapsed": true
+    "width": 315.5
   },
   "right": {
     "id": "deaca29e45e8bc30",
@@ -113,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Welcome.md",
+                "file": "Claude Code 完全使用手册.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -123,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Welcome"
+              "title": "Backlinks for Claude Code 完全使用手册"
             }
           },
           {
@@ -175,21 +156,21 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Welcome.md",
+                "file": "Claude Code 完全使用手册.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Welcome"
+              "title": "Outline of Claude Code 完全使用手册"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 885.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -199,14 +180,25 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "digitalgarden:Digital Garden Publication Center": false
     }
   },
   "active": "72a96cf941b407a1",
   "lastOpenFiles": [
+    "Claude Code 高级功能指南.md",
     "Coding Productivity Tips.md",
-    "AI Coding Tools.md",
+    "Claude Code 终端操作与高级技巧.md",
+    "Claude Code 完全使用手册.md",
+    "Claude Code 工作流最佳实践.md",
+    "Claude Code 企业部署与安全.md",
+    "Claude Agent SDK 深入探索.md",
+    "Claude Code CLAUDE.md 配置指南.md",
+    "Claude Code Plugins 深入探索.md",
+    "Claude Code Skills 深入探索.md",
+    "Claude Code 斜杠命令深入探索.md",
     "AI Coding Tools Index.md",
+    "AI Coding Tools.md",
     "Welcome.md",
     "AI Coding Tools 2025-2026.md"
   ]
